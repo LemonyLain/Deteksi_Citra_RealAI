@@ -1,0 +1,10 @@
+# Versi minimum. Untuk reprodusibilitas penuh, ganti dengan versi persis dari lingkungan yang dipakai:
+#   pip freeze | findstr /i "tensorflow keras numpy pandas scikit-learn pillow matplotlib"
+tensorflow>=2.16          # termasuk Keras 3
+numpy
+pandas
+scikit-learn
+pillow>=11.3              # baca dan simpan AVIF; untuk Pillow lama: pip install pillow-heif
+matplotlib
+ipykernel                 # menjalankan notebook di VS Code / Jupyter
+# pillow-heif             # opsional, hanya bila Pillow < 11.3
